@@ -14,3 +14,11 @@ Explanation :
 * **hotfix/** : fix branch. _Should only be forked from master_
 
 * **release/** : pre prod branch, between develop and master 
+
+
+## 3. Continuous deployment:
+
+For management persepctiv we added the continuous deployment with prod preview etc via Vercel. Each merged branch inside dev and dev from master should all have a working preview link provided by Vercel.
+
+⚠️ **All Vercel test HAVE TO pass before merging.**
+
